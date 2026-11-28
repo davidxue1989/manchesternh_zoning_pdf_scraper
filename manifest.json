@@ -165,8 +165,10 @@
   "2026-11-12_ZBA2026-104_SOUTH_MAIN_STREET_20_PACKET.PDF",
   "2026-11-12_ZBA_AGENDA.PDF",
   "2026-12-03_S2026-019_388_ELGIN_AVENUE.PDF",
+  "2026-12-03_SP2025-023_EXTENSION_139_CENTRAL_STREET.PDF",
   "2026-12-03_SP2026-021_CU2026-014_298_QUEEN_CITY_AVENUE.PDF",
   "2026-12-03_SP2026-022_CU2026-015_500_SECOND_STREET.PDF",
+  "2026-12-03_SP2026-023_792_GOLD_ST.PDF",
   "agendacenter::https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_01072026-1028",
   "agendacenter::https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_01142026-1034",
   "agendacenter::https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_01212026-1042",
@@ -234,6 +236,7 @@
   "agendacenter::https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-1826",
   "agendacenter::https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-1835",
   "agendacenter::https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-1842",
+  "agendacenter::https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-1846",
   "archive::https://www.concordnh.gov/Archive.aspx?ADID=9207",
   "archive::https://www.concordnh.gov/Archive.aspx?ADID=9254",
   "archive::https://www.concordnh.gov/Archive.aspx?ADID=9298",
@@ -378,5 +381,6 @@
   "portsmouth::https://files.portsmouthnh.gov/agendas/2026/Zoning%20Board%20of%20Adjustment/10-27-2026%20Meeting/10-27-2026%20BOA%20AG.pdf",
   "portsmouth::https://files.portsmouthnh.gov/agendas/2026/Zoning%20Board%20of%20Adjustment/11-17-2026%20Meeting/11-17-2026%20BOA%20AG..pdf",
   "portsmouth::https://files.portsmouthnh.gov/agendas/2026/Zoning%20Board%20of%20Adjustment/11-17-2026%20Meeting/11-17-2026%20BOA%20AG.pdf",
-  "portsmouth::https://files.portsmouthnh.gov/agendas/2026/Zoning%20Board%20of%20Adjustment/11-17-2026%20Meeting/11-17-2026%20BOA%20AG_REV.pdf"
+  "portsmouth::https://files.portsmouthnh.gov/agendas/2026/Zoning%20Board%20of%20Adjustment/11-17-2026%20Meeting/11-17-2026%20BOA%20AG_REV.pdf",
+  "portsmouth::https://files.portsmouthnh.gov/agendas/2026/Zoning%20Board%20of%20Adjustment/11-24-26%20Meeting/11-24-2026%20BOA%20AG.pdf"
 ]
