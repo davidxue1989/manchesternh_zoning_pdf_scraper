@@ -267,6 +267,7 @@
   "archive::https://www.concordnh.gov/Archive.aspx?ADID=9672",
   "archive::https://www.concordnh.gov/Archive.aspx?ADID=9721",
   "archive::https://www.concordnh.gov/Archive.aspx?ADID=9767",
+  "archive::https://www.concordnh.gov/Archive.aspx?ADID=9840",
   "civicclerk::https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14429,plainText=false)",
   "civicclerk::https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14440,plainText=false)",
   "civicclerk::https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14581,plainText=false)",
